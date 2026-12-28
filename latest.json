@@ -1,0 +1,5 @@
+{
+  "version": "0.5.1",
+  "notes": "ShhAI can now look for a newer version when you ask it to. Version 0.5 added asking a cloud model one question from inside any chat, tables in replies, and a simpler opening screen.",
+  "page": "https://github.com/marktroy3-hash/shhai#download"
+}
